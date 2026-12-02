@@ -1,0 +1,22 @@
+{
+  "name": "process-viewer-usage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Usage example for @x12i/process-viewer: run the public quickstart without production credentials.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node --check src/index.mjs"
+  },
+  "dependencies": {
+    "@x12i/process-viewer": "0.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x12i-sdk/process-viewer.git"
+  },
+  "homepage": "https://www.npmjs.com/package/@x12i/process-viewer"
+}
